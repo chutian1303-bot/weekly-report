@@ -22,4 +22,4 @@ node build-site.mjs
 
 ## Deploy
 
-GitHub Pages is configured through `.github/workflows/deploy.yml`.
+The repo contains a static `index.html` at the root, so it can be published directly with GitHub Pages from the `main` branch root.
