@@ -505,7 +505,7 @@ const html = `<!DOCTYPE html>
 
       function route() {
         const hash = window.location.hash || '#/';
-        const match = hash.match(/^#\/report\/(.+)$/);
+        const match = hash.match(/^#\\\/report\\\/(.+)$/);
         if (!match) {
           showHome();
           return;
